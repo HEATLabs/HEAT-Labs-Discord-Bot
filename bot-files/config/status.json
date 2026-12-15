@@ -178,8 +178,58 @@
     },
     {
       "type": "playing",
+      "name": "Exploring Season 3 meta",
+      "message": "Nothing is balanced"
+    },
+    {
+      "type": "Watching",
+      "name": "Someone snipe with Chopper",
+      "message": "It was inevitable"
+    },
+    {
+      "type": "Watching",
+      "name": "Remmy using thermals... Again",
+      "message": "Remmy 1:21"
+    },
+    {
+      "type": "Watching",
+      "name": "Someone turning on wall hacks",
+      "message": "He only pressed R"
+    },
+    {
+      "type": "Watching",
+      "name": "Remmy using thermals... Again",
+      "message": "Remmy 1:21"
+    },
+    {
+      "type": "playing",
       "name": "Counting Flairs",
       "message": "Counting Flairs"
+    },
+    {
+      "type": "Watching",
+      "name": "Teammates run away from my healing drone",
+      "message": "Can't fix stupid"
+     },
+    {
+      "type": "Watching",
+      "name": "Teammates run away from my healing drone",
+      "message": "Can't fix stupid"
+    },
+    {
+     "type": "playing",
+     "name": "Weaponising poor driving",
+     "message": "It's a passive ability"
+    },
+    {
+     "type": "playing",
+     "name": "Establishing a Killzone",
+     "message": "Please remain stationary"
+    },
+    {
+     "type": "playing",
+     "name": "Refusing to move",
+     "message": "It's called Killzone"
     }
   ]
 }
