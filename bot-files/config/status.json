@@ -183,22 +183,17 @@
     },
     {
       "type": "Watching",
-      "name": "Someone snipe with Chopper",
+      "name": "Shouting at someone sniping with Chopper",
       "message": "It was inevitable"
     },
     {
       "type": "Watching",
-      "name": "Remmy using thermals... Again",
-      "message": "Remmy 1:21"
-    },
-    {
-      "type": "Watching",
-      "name": "Someone turning on wall hacks",
+      "name": "Spectating someone turning on wall hacks",
       "message": "He only pressed R"
     },
     {
       "type": "Watching",
-      "name": "Remmy using thermals... Again",
+      "name": "Watching Remmy using thermals... Again",
       "message": "Remmy 1:21"
     },
     {
@@ -208,7 +203,7 @@
     },
     {
       "type": "Watching",
-      "name": "Teammates run away from my healing drone",
+      "name": "Watching teammates run away from my healing drone",
       "message": "Can't fix stupid"
     },
     {
