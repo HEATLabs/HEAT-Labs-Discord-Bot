@@ -175,6 +175,11 @@
       "type": "playing",
       "name": "Getting yelled at by cloudflare",
       "message": "Getting yelled at by cloudflare"
+    },
+    {
+      "type": "playing",
+      "name": "Counting Flairs",
+      "message": "Counting Flairs"
     }
   ]
 }
