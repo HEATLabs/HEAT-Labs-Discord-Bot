@@ -63,7 +63,7 @@
     },
     {
       "type": "watching",
-      "name": "{server_count} servers argue over updates",
+      "name": "Watching {server_count} servers argue over updates",
       "message": "Watching drama"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "type": "listening",
-      "name": "{user_count} users in voice chat",
+      "name": "Listening to {user_count} users in VC",
       "message": "My ears hurt"
     },
     {
