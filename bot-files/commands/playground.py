@@ -32,15 +32,11 @@ class PlaygroundCommands(commands.Cog):
                 name="🎮 Available Playground Features",
                 value=(
                     "🎯 [**Tier List Creator**](https://heatlabs.net/playground/tierlist) - Create your own ranking for tanks, maps and agents\n"
-                    "⚙️ [**Game Configurator**](https://heatlabs.net/playground/configurator) - Customize your World of Tanks: HEAT experience\n"
+                    "⚙️ [**Player Records**](https://heatlabs.net/playground/player-records) - Explore the greatest achievements in World of Tanks: HEAT\n"
                     "🎲 [**Tank Roulette**](https://heatlabs.net/playground/roulette) - Spin the roulette to get a random tank to play\n"
-                    "🖥️ [**Game Servers**](https://heatlabs.net/playground/game-servers) - Live tracking for all World of Tanks: HEAT game servers\n"
-                    "📊 [**Game Data**](https://heatlabs.net/playground/game-data) - Statistics, achievements, and detailed gameplay insights\n"
-                    "📱 [**HEAT Labs Application**](https://heatlabs.net/playground/heat-labs-app) - Download our app on your Phone or Desktop\n"
                     "📝 [**Wordle Game**](https://heatlabs.net/playground/wordle) - World of Tanks: HEAT inspired Wordle game\n"
-                    "🏰 [**Tank Defense Game**](https://heatlabs.net/playground/tank-defense) - Survive waves of enemy tanks as long as possible\n"
+                    "🏰 [**Community Memes**](https://heatlabs.net/memes) - A collection of community-made and official HEAT Labs memes\n"
                     "🔊 [**Soundboard**](https://heatlabs.net/playground/soundboard) - Listen to all sounds from World of Tanks: HEAT\n"
-                    "⏰ [**Alpha 3 Countdown**](https://heatlabs.net/playground/alpha-3-playtest) - Countdown for the launch of Alpha 3 playtest\n"
                 ),
                 inline=False,
             )
