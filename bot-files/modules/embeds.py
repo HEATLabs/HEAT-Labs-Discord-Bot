@@ -34,7 +34,7 @@ def create_embed(
 # Add standardized footer to an embed
 def add_embed_footer(embed: discord.Embed) -> discord.Embed:
     embed.set_footer(
-        text="© 2025 - 2026 HEAT Labs | Official Discord App",
+        text="© 2025 - 2027 HEAT Labs | Official Discord App",
         icon_url="https://raw.githubusercontent.com/HEATLabs/HEAT-Labs-Discord-Bot/refs/heads/main/bot-files/assets/public-assets/profile/logo.png",
     )
     embed.timestamp = datetime.now()
